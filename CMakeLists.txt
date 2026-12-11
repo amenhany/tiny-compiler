@@ -8,4 +8,6 @@ include_directories(${CMAKE_SOURCE_DIR}/include)
 
 add_subdirectory(lib/Support)
 add_subdirectory(lib/Lexer)
+add_subdirectory(lib/AST)
+add_subdirectory(lib/Parse)
 add_subdirectory(tools/tc)

@@ -4,6 +4,7 @@ add_executable(tc
 
 target_link_libraries(tc
   PRIVATE
+    tcParse
     tcLexer
     tcSupport
 )
